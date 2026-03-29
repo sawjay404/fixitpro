@@ -5,6 +5,8 @@ import Portfolio from './assets/Components/Portfolio/Portfolio'
 import Testimonials from './assets/Components/Testimonials/Testimonials'
 import About from './assets/Components/About/About'
 import Footer from './assets/Components/Footer/Footer'
+import Dashboard from './assets/Components/Dashboard/Dashboard'
+
 
 const App = () => {
   const [isDarkMode, setIsDarkMode] = useState(true);
@@ -29,6 +31,10 @@ const App = () => {
       <Testimonials setIsFormOpen={setShowPopup} />
       <About setIsFormOpen={setShowPopup} />
       <Footer setIsFormOpen={setShowPopup} />
+      <Dashboard setIsFormOpen={setShowPopup} />
+      
+      
+      
     </div>
   )
 }

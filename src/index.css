@@ -1,1 +1,40 @@
 @import "tailwindcss";
+
+@theme {
+  --color-wedding-purple: #4a154b;
+  --color-wedding-gold: #c5a065;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-script: "Pinyon Script", cursive;
+}
+
+@layer components {
+  /* Fix: The "Ink Bleed" instead of a flat gradient */
+  .watercolor-soak {
+    background: radial-gradient(circle at 50% -10%, 
+      #4a154b 0%, 
+      #4a154b 35%, 
+      rgba(74, 21, 75, 0.8) 55%, 
+      transparent 90%
+    );
+  }
+
+  /* Fix: The Marble Texture (Crucial for high-end feel) */
+  .marble-overlay {
+    background-image: url('https://www.transparenttextures.com/patterns/marble-vaze.png');
+    background-color: #ffffff;
+    background-blend-mode: multiply;
+  }
+
+  /* Fix: 24k Gold Foil Shimmer */
+  .gold-foil-button {
+    background: linear-gradient(135deg, #bf953f 0%, #fcf6ba 45%, #b38728 55%, #fbf5b7 100%);
+    background-size: 200% 200%;
+    animation: gold-flow 5s linear infinite;
+    box-shadow: 0 10px 30px rgba(191, 149, 63, 0.3);
+  }
+
+  @keyframes gold-flow {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+  }
+}
